@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M-Space</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">M-Space</a>
+
+      <input type="checkbox" id="nav-toggle">
+      <label for="nav-toggle" class="burger-btn" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li class="dropdown">
+          <a href="workspace.html">Jelajahi Ruang Kerja ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="workspace.html">Semua Ruangan</a></li>
+            <li><a href="coworking.html">Coworking Space</a></li>
+            <li><a href="private.html">Private Office</a></li>
+            <li><a href="meeting.html">Meeting Room</a></li>
+            <li><a href="daily.html">Daily Office</a></li>
+            <li><a href="event.html">Event Space</a></li>
+            <li><a href="studio.html">Studio</a></li>
+          </ul>
+        </li>
+        <li><a href="booking.html">Booking & Lokasi</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-banner" style="background-image: url('homepict/heropict.png');">
+        <div class="hero-content">
+          <h1>Solusi Ruang Kerja Premium &amp; Fleksibel</h1>
+          <p>Dapatkan ruang kerja yang menginspirasi, fasilitas terbaik, dan jaringan komunitas yang dinamis untuk pertumbuhan bisnis Anda.</p>
+          <a href="workspace.html" class="btn-white">Jelajahi Ruang Kerja-mu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: M-SPACE ADALAH... + 3 FOTO POP-UP -->
+  <section class="about-intro" id="tentang">
+    <div class="container">
+      <h2 class="section-title-yellow">
+        M-SPACE ADALAH JARINGAN RUANG KERJA BERSAMA &amp; RUANG KANTOR PREMIUM TERBESAR DI INDONESIA
+      </h2>
+
+      <div class="intro-grid">
+        <div class="photo-trio">
+          <img src="homepict/pict1home.jpg">
+          <img src="homepict/pict2home.jpg">
+          <img src="homepict/pict3home.jpg">
+        </div>
+        <div class="intro-text">
+          <p>Kami membantu menghubungkan Anda dengan ruang kerja yang tepat. <span>M-Space</span> menawarkan solusi yang modern, fleksibel, dan menyesuaikan dengan lingkungan kerja yang terus berubah saat ini.</p>
+          <p>Dengan jaringan yang tersebar di berbagai kota di Indonesia, kami menghadirkan pilihan ruang kerja yang fleksibel dan mendukung produktivitas tim maupun individu.</p>
+          <a href="workspace.html" class="btn-outline-sm">Selengkapnya ›</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION KUNING: RUANG KERJA-MU, SESUAI GAYA-MU -->
+  <section class="yellow-showcase">
+    <div class="container showcase-grid">
+      <div class="showcase-left">
+        <h2>Ruang Kerja-mu,<br>Sesuai Gaya-mu</h2>
+
+        <div class="room-pill-grid">
+          <a href="coworking.html" class="room-pill">Coworking Space</a>
+          <a href="private.html" class="room-pill">Private Office</a>
+          <a href="meeting.html" class="room-pill">Meeting Room</a>
+          <a href="daily.html" class="room-pill">Daily Office</a>
+          <a href="event.html" class="room-pill">Event Space</a>
+          <a href="studio.html" class="room-pill">Studio</a>
+        </div>
+
+        <a href="booking.html" class="btn-dark">Booking Sekarang</a>
+      </div>
+
+      <div class="showcase-image">
+        <img src="homepict/pict4home.png" alt="Interior Ruang Kerja M-Space">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION PETA LOKASI -->
+  <section class="location-preview">
+    <div class="container location-grid">
+      <div class="map-box">
+        <img src="homepict/pict5home.png " alt="Peta Cabang M-Space di Indonesia">
+      </div>
+      <div class="location-info">
+        <h2>Kerja dari Mana Saja,<br>di Seluruh Negeri</h2>
+        <p>Dengan lokasi yang tersebar di Jakarta, Tangerang, Semarang, Solo, Surabaya, Bali, Palembang, dan Pontianak.
+           Anda dapat bekerja secara produktif di mana pun sesuai kebutuhan bisnis Anda.</p>
+        <a href="booking.html#lokasi" class="btn-outline-sm">Lihat Lokasi ›</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (ALAMAT, JAM BUKA, TELEPON & EMAIL SAMA-SAMA TIDAK BOLD) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">M-Space</a>
+          <p>Langganan untuk berita &amp; informasi terbaru</p>
+          <form class="subscribe-form" action="#langganan-sukses" method="get">
+            <input type="email" placeholder="Masukkan email Anda" required>
+            <button type="submit">Langganan</button>
+          </form>
+          <div class="social-links">
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">in</a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">f</a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">IG</a>
+            <a href="https://tiktok.com" target="_blank" aria-label="TikTok">TT</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Navigasi Utama</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="workspace.html">Jelajahi Ruang Kerja</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="booking.html#lokasi">Lokasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Informasi</h4>
+          <ul>
+            <li>
+              Alamat:<br>
+              <a href="https://maps.google.com/?q=Jl.+Slamet+Riyadi+No.+22+Solo" target="_blank">
+              Jl. Slamet Riyadi No. 22,<br>Solo 11223
+              </a>
+            </li>
+            <li>
+              Jam Buka:<br>
+              Everyday, 24 Jam
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li>
+              Telepon:<br>
+              <a href="https://wa.me/6289512345678?text=Halo%20M-Space,%20saya%20ingin%20tanya%20seputar%20booking%20ruangan." target="_blank">
+                0895-1234-5678
+              </a>
+            </li>
+            <li>
+              Email:<br>
+              <a href="mailto:work@m-space.com.id">work@m-space.com.id</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">&copy; Hak Cipta 2026 M-Space. Semua Hak Dilindungi.</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

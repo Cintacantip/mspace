@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Halaman Tidak Ditemukan | M-Space</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Override khusus halaman 404 agar sesuai desain Figma */
+    body.page-404 {
+      background-color: var(--accent-yellow);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body.page-404 .navbar {
+      background-color: transparent;
+      backdrop-filter: none;
+      border-bottom: none;
+      padding: 28px 0;
+    }
+
+    /* Menu rata kanan sesuai desain (tanpa teks logo di kiri) */
+    body.page-404 .nav-wrapper {
+      justify-content: flex-end;
+    }
+
+    /* Garis bawah navigasi jadi hitam agar terlihat di atas background kuning */
+    body.page-404 .nav-links > li > a::after {
+      background-color: var(--text-dark);
+    }
+
+    .error-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 24px 80px;
+    }
+
+    .error-box {
+      width: 100%;
+      max-width: 780px;
+      border: 1.5px solid var(--text-dark);
+      padding: 64px 40px;
+      text-align: center;
+    }
+
+    .error-code {
+      font-family: var(--font-serif);
+      font-size: 88px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 18px;
+    }
+
+    .error-box h1 {
+      font-family: var(--font-sans);
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--text-dark);
+      margin-bottom: 18px;
+    }
+
+    .error-box p {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--white);
+      max-width: 520px;
+      margin: 0 auto 32px;
+      line-height: 1.5;
+    }
+
+    .btn-404-white {
+      display: inline-block;
+      background-color: var(--white);
+      color: var(--text-dark);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 64px;
+      border-radius: 6px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-404-white:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Footer hitam polos sesuai desain */
+    .footer-404 {
+      background-color: var(--dark-footer);
+      color: var(--white);
+      text-align: center;
+      padding: 52px 24px;
+      font-size: 11px;
+      letter-spacing: 0.4px;
+    }
+
+    @media (max-width: 680px) {
+      .error-box {
+        padding: 44px 24px;
+      }
+
+      .error-code {
+        font-size: 68px;
+      }
+
+      .btn-404-white {
+        width: 100%;
+        padding: 13px 24px;
+      }
+    }
+  </style>
+</head>
+<body class="page-404">
+
+  <!-- NAVBAR TRANSPARAN RATA KANAN + BURGER RESPONSIF -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <input type="checkbox" id="nav-toggle">
+      <label for="nav-toggle" class="burger-btn" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li class="dropdown">
+          <a href="workspace.html">Jelajah Ruang Kerja ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="workspace.html">Semua Ruangan</a></li>
+            <li><a href="detail-coworking.html">Coworking Space</a></li>
+            <li><a href="detail-private.html">Private Office</a></li>
+            <li><a href="detail-meeting.html">Meeting Room</a></li>
+            <li><a href="detail-daily.html">Daily Office</a></li>
+            <li><a href="detail-event.html">Event Space</a></li>
+            <li><a href="detail-studio.html">Studio</a></li>
+          </ul>
+        </li>
+        <li><a href="booking.html">Booking & Lokasi</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- KOTAK TENGAH 404 -->
+  <main class="error-main">
+    <div class="error-box">
+      <div class="error-code">404</div>
+      <h1>Oops! Ruang yang Kamu Cari Tidak Ditemukan</h1>
+      <p>Halaman yang kamu tuju mungkin sudah dipindahkan atau alamat URL-nya keliru. Yuk kembali ke halaman utama M-Space.</p>
+      <a href="index.html" class="btn-404-white">Kembali ke Beranda</a>
+    </div>
+  </main>
+
+  <!-- FOOTER POLOS -->
+  <div class="footer-bottom">&copy; Hak Cipta 2026 M-Space. Semua Hak Dilindungi.</div>
+  </footer>
+
+</body>
+</html>
